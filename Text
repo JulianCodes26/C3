@@ -1,0 +1,7 @@
+This Current version of this program was used to work with specifically track1.txt
+as that was the track format that I was trying to use the most and it was also used as a example
+in Program 3 info.
+
+This program currently Operates a predetermined path for all cars in the track to see if the cars actually
+move from the beginning to the (F) finish line.
+
